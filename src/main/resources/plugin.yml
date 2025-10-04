@@ -1,0 +1,7 @@
+name: GummyDeathbans
+version: '${version}'
+depend:
+  - Multiverse-Core
+  - FactionsKore
+  - PlaceholderAPI
+main: com.candyrealms.gummydeathbans.GummyDeathbans

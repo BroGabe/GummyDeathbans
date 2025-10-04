@@ -1,0 +1,19 @@
+prefix: "&4&lDeathBans &8»"
+
+messages:
+  death-title: '&4&lYOU HAVE DIED'
+  death-subtitle-lives: '&fYou now have &c&n%lives% &flives left!'
+  death-subtitle: '&fYour ban will expire in &c&n5&f minutes!'
+  unban-title: '&a&lYOU HAVE BEEN UNBANNED'
+  unban-subtitle: '&fYou may now return to &a&n/warp superkoth!'
+
+settings:
+  world-name: 'superkoth' # The world where deathbans are activated
+  spawn-location: "world:-97:128:-2:-89.8:-0.4"
+  koth-location: "superkoth:19:81:-1:179.7:-1.6"
+  koth-spawn: "superkoth:18:113:127:-179.6:1.1"
+  allowed-radius: 200 # The max radius a player can float from koth-location
+  ban-time: 30 # 300 seconds is 5 minutes
+  max-lives: 3
+
+
